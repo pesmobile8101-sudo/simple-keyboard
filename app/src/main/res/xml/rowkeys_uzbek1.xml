@@ -22,6 +22,6 @@
     <include latin:keyboardLayout="@xml/rowkeys_qwerty1" />
     <!-- U+006F/U+02BB: "oʻ" LATIN SMALL LETTER O/MODIFIER LETTER TURNED COMMA -->
     <Key
-        latin:keySpec="o&#x02BB;"
+        latin:keySpec="ö"
         latin:keyLabelFlags="followKeyLetterRatio" />
 </merge>
