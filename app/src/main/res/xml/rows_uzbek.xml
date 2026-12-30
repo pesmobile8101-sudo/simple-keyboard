@@ -25,13 +25,15 @@
     <Row latin:keyWidth="9.091%p" >
         <include latin:keyboardLayout="@xml/rowkeys_uzbek2" />
     </Row>
-    <Row latin:keyWidth="9.2%p" >
+    <Row latin:keyWidth="8%p" >
         <Key
             latin:keyStyle="shiftKeyStyle"
             latin:keyWidth="14%p" />
         <include
-            latin:keyXPos="17.8%p"
+            latin:keyXPos="14%p"
             latin:keyboardLayout="@xml/rowkeys_qwerty3" />
+        <Key latin:keySpec="ş" />
+<Key latin:keySpec="ç" />
         <Key
             latin:keyStyle="deleteKeyStyle"
             latin:keyXPos="86%p"
