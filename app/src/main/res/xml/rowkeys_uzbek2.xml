@@ -22,7 +22,7 @@
     <include latin:keyboardLayout="@xml/rowkeys_qwerty2" />
     <!-- U+0067/U+02BB: "gʻ" LATIN SMALL LETTER G/MODIFIER LETTER TURNED COMMA -->
     <Key
-        latin:keySpec="g&#x02BB;"
+        latin:keySpec="ğ"
         latin:keyLabelFlags="followKeyLetterRatio" />
     <!-- U+02BC: "ʼ" MODIFIER LETTER APOSTROPHE -->
     <Key latin:keySpec="&#x02BC;" />
